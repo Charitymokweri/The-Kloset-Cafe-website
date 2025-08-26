@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Kloset Café</title>
+    <link rel="stylesheet" href="cafe.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="header">
+      <nav>
+        <nav class="logo">The Kloset Café</nav>
+        <div class="nav-links" id="navLinks">
+          <ul>
+            <li>
+              <a href="home">Home</a>
+            </li>
+            <li>
+              <a href="about">About</a>
+            </li>
+            <li>
+              <a href="menu">Menu</a>
+            </li>
+            <li>
+              <a href="contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </section>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Discover The Kloset Café</h2>
+        <p>
+          Experience a cozy, welcoming space where every sip and bite is crafted
+          <br />
+          with care. Join us for your favorite handcrafted coffee, fresh
+          pastries,
+          <br />
+          or a relaxing breakfast in a stylish setting designed to make you feel
+          <br />
+          at home. Whether morning, noon, or night, The Kloset Café is your
+          <br />
+          perfect gathering place to unwind, connect, and enjoy quality moments.
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <img src="images/kloset.jpg" alt="Inside The Kloset Café" width="300" />
+      </div>
+    </section>
+    <main>
+     <div class="menu">
+      <h2>
+        MENU
+      </h2>
+     </div>
+      <div class="menu-grid">
+         
+        <div class="menu-item">
+          <img src="images/espresso.jpg" alt="Espresso" width="300" />
+          <h3>Espresso</h3>
+          <p>Rich, full-bodied espresso shot</p>
+          <span>Ksh 150</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/cappucino.jpg" alt="Cappucino" width="300" />
+          <h3>Cappucino</h3>
+          <p>Creamy cappuccino with a velvety foam</p>
+          <span>Ksh 180</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/latte.jpg" alt="Latte" width="300" />
+          <h3>Latte</h3>
+          <p>Smooth and milky coffee with a touch of sweetness</p>
+          <span>Ksh 200</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/mocha.jpg" alt="Mocha" width="300" />
+          <h3>Mocha</h3>
+          <p>Chocolate-infused coffee with whipped cream</p>
+          <span>Ksh 220</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/coldbrew.jpg" alt="Cold Brew" width="300" />
+          <h3>Cold Brew</h3>
+          <p>Refreshed served over ice with a hint of caramel</p>
+          <span>Ksh 250</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/frenchpress.jpg" alt="French Press" width="300" />
+          <h3>French Press</h3>
+          <p>Robust coffee brewed to perfection</p>
+          <span>Ksh 250</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/affogato.jpg" alt="Affogato" width="300" />
+          <h3>Affogato</h3>
+          <p>Espresso poured over a scoop of vanilla ice cream</p>
+          <span>Ksh 250</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/macchiato.jpg" alt="Macchiato" width="300" />
+          <h3>Macchiato</h3>
+          <p>Espresso with a dash of frothy milk</p>
+          <span>Ksh 180</span>
+        </div>
+
+        <div class="menu-item">
+          <img
+            src="images/turkishcoffee.jpg"
+            alt="Turkish Coffee"
+            width="300"
+          />
+          <h3>Turkish Coffee</h3>
+          <p>Traditional strong coffee served with spice</p>
+          <span>Ksh 200</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/flatwhite.jpg" alt="Flat White" width="300" />
+          <h3>Flat White</h3>
+          <p>Silky smooth coffee with thin layer of microfoam</p>
+          <span>Ksh 200</span>
+        </div>
+      </div>
+    </main>
+
+    <form action="/submit-form" method="post">
+      <div class="contact">
+        CONTACT US
+      </div>
+      <div>
+        <label for="name">Name</label><br />
+        <br />
+        <input type="text " id="name" name="user-name" required /> <br /><br />
+
+        <label for="email">Email</label> <br />
+        <br />
+        <input type="email" id="email" name="user-email" required />
+        <br /><br />
+
+        <label for="message">Your inquiry</label> <br />
+        <br />
+        <textarea name="user-message" id="message" rows="5" required></textarea>
+        <br />
+        <br />
+      </div>
+      <div type submit>
+        <button>Send Message</button>
+      </div>
+    </form>
+
+    <footer>
+      <div class="footer-logo">The Kloset Café</div>
+
+      <address class="footer-contact">
+        <p>Email: hello@klosetcafe.com</p>
+        <p>Phone: +254 700 123 456</p>
+        <p>Address: Nairobi, Kenya</p>
+      </address>
+
+      <div class="social-icons">
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+
+        <a
+          href="https://whatsapp.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+      </div>
+
+      <p class="copyright">© 2025 The Kloset Café. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
